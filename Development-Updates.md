@@ -2,9 +2,10 @@ On Jan 30, 2026, we announced to the world the Shortcircuit XT beta. That beta a
 
 Since we are not doing individual versions of the beta, rather than a versioned change log, we will update this document with changes sort of every few weeks or so in a human consumable way.
 
-This document has not been updated since the beta, commit f91ea55e, Feb 5 2026.
 
-## February 2026 Changes
+## February 1-7 2026: Beta Week One
+
+This commit f91ea55e, Feb 5 2026.
 
 ### Larger bug fixes
 
