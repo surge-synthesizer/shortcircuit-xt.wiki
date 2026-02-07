@@ -25,10 +25,10 @@ Trackpad:
 
 - Pinch-magnify: Horizontal zoom
 - Shift + Pinch-magnify: Vertical zoom
-- 2 finger pan left/right: Horizontal pan
-- 2 finger pan up/down: Vertical pan
+- 2 finger pan left/right: Horizontal scroll
+- 2 finger pan up/down: Vertical scroll
 
-Mousewheel (if present) and Trackpad 2 vertical pan:
+Mousewheel (if present) and Trackpad 2 vertical motion:
 
 - No modifier: Vertical scroll
 - Option ⌥ : Vertical Zoom
