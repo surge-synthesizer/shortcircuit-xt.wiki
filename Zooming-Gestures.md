@@ -11,8 +11,8 @@ Dragging the small magnifying glass in the bottom corner of the mapping area wil
 
 - Wheel: Vertically scroll if zoomed
 - Shift + Wheel: Horizontally scroll if zoomed
-- Alt + Wheel: Vertically zoom
-- Shift + Alt + Wheel: Horizontally zoom
+- Alt/⌥ + Wheel: Vertically zoom
+- Shift + Alt/⌥ + Wheel: Horizontally zoom
 
 (Note: macOS achieves the shift-gestures by the operating system converting shift-wheel into horizontal wheel; If your OS
 is configured differently these may vary)
