@@ -1,1 +1,36 @@
-What are the gestures to zoom?
+The sample- and mapping areas in the edit screen have full zoom and pan capability in both directions (key/vel for mapping, and time/amplitude for sample). These are accessed either through magnify gestures on a macOS trackpad, mouse wheel gestures, or through the zoom handle at the bottom corner. Because of a different set of OS-default key bindings, Windows/Linux mouse modifiers differ from macOS in a few cases.
+
+## Zoom Handle (all OSes)
+
+![AltZoomUI](https://github.com/user-attachments/assets/65ff3283-24bb-4a51-9dc6-aef527a75771)
+
+Dragging the small magnifying glass in the bottom corner of the mapping area will allow zoom in both horizontal and vertical directions.
+
+## Windows and Linux
+
+Mouse Wheel: 
+
+- Vertical Mouse Wheel (or single mouse wheel)
+   - Wheel: Vertically scroll if zoomed
+   - Shift + Wheel: Horizontally scroll if zoomed
+   - Alt + Wheel: Vertically zoom
+   - Shift + Alt + Wheel: Horizontally zoom
+- Horizontal Mouse Wheel (if present)
+   - Wheel: Horizontally scroll
+   - Shift + Wheel: Horizontally zoom
+
+## macOS
+
+Trackpad:
+
+- Pinch-magnify: Horizontal zoom
+- Shift + Pinch-magnify: Vertical zoom
+- 2 finger pan left/right: Horizontal pan
+- 2 finger pan up/down: Vertical pan
+
+Mousewheel (if present) and Trackpad 2 vertical pan:
+
+- No modifier: Vertical scroll
+- Option ⌥ : Vertical Zoom
+- Command ⌘ : Horizontal scroll
+- Command + Option ⌥ +  ⌘ : Horizontal Zoom
