@@ -7,13 +7,24 @@ Since we are not doing individual versions of the beta, rather than a versioned 
 
 This commit f91ea55e, Feb 5 2026.
 
+### Larger new features and changes
+
+- Add a 'Play Sample' gated mod target, which in conjunction with the "In Release" source lets you do onRelease playback. Youtube walk through [here](https://www.youtube.com/watch?v=VFYwLfqHS8g)
+- Fix the various mis-mash of zoom gestures we had in the sample and mapping window, which made life painful for everyone who didn't just use a mac trackpad. Documentation [here](Zooming-Gestures)
+
 ### Larger bug fixes
 
 - Fix a DSP bug where in some parallel modes, turning off a processor would generate unbounded noise
 - Fix an SFZ import bug where opcodes with no region would crash the engine
 - Fix a problem where collected/relative parts and multis written on windows would not load on mac/lin due to path separators
 
-### Smaller Bug Fixes
+### Smaller new features and changes
+
+- UI
+  - Deselect all by click in unused group/zone tree
+  - When importing a compound SF2, Gig, etc... don't put filename and index in zones
+
+### Smaller bug fixes
 
 - UI
   - Temposync correctly displayed in bus/part effects
@@ -22,13 +33,9 @@ This commit f91ea55e, Feb 5 2026.
   - Make arrow keys work in multiswitch
   - Improve multi-sample drop into mapping region from spacing and root 
   - Correct multi-sample drop in hZoomed mapping display 
+  - When switching a processor to none, correct the toggle power tooltip
+  - About screen copy button still shows on second, third, etc... 
  
-### New Features and Changes
-
-- UI
-  - Deselect all by click in unused group/zone tree
-  - When importing a compound SF2, Gig, etc... don't put filename and index in zones
-
 
 ## Jan 31 (First beta day) changes
 
