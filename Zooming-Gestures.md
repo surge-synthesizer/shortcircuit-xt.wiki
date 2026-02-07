@@ -1,0 +1,1 @@
+What are the gestures to zoom?
