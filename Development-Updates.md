@@ -5,12 +5,13 @@ Since we are not doing individual versions of the beta, rather than a versioned 
 
 ## February 1-7 2026: Beta Week One
 
-(As of commit 2d68a853d5, Feb 7 2026)
+First week of beta (up until commit 6aef96) generated a wealth of feedback, leading to features, bug fixes, and more.
 
 ### Larger new features and changes
 
 - Add a 'Play Sample' gated mod target, which in conjunction with the "In Release" source lets you do onRelease playback. Youtube walk through [here](https://www.youtube.com/watch?v=VFYwLfqHS8g)
 - Fix the various mis-mash of zoom gestures we had in the sample and mapping window, which made life painful for everyone who didn't just use a mac trackpad. Documentation [here](Zooming-Gestures)
+- Apply geometry edits to the entire selection, allowing multi-zone moves, resizes, fades, and more. YouTube walk through [here](https://www.youtube.com/watch?v=ogD63tkCiXo)
 
 ### Larger bug fixes
 
@@ -20,22 +21,23 @@ Since we are not doing individual versions of the beta, rather than a versioned 
 
 ### Smaller new features and changes
 
-- UI
-  - Deselect all by click in unused group/zone tree
-  - When importing a compound SF2, Gig, etc... don't put filename and index in zones
+- Deselect all by click in unused group/zone tree
+- When importing a compound SF2, Gig, etc... don't put filename and index in zones
+- Improve the layout of the EQ processors
 
 ### Smaller bug fixes
 
-- UI
-  - Temposync correctly displayed in bus/part effects
-  - Avoid a situation where screen reader users would experience a crash
-  - Fix some initial accessibility problems
-  - Make arrow keys work in multiswitch
-  - Improve multi-sample drop into mapping region from spacing and root 
-  - Correct multi-sample drop in hZoomed mapping display 
-  - When switching a processor to none, correct the toggle power tooltip
-  - About screen copy button still shows on second, third, etc... 
- 
+- Temposync correctly displayed in bus/part effects
+- Avoid a situation where screen reader users would experience a crash
+- Fix some initial accessibility problems
+- Make arrow keys work in multiswitch
+- Improve multi-sample drop into mapping region from spacing and root 
+- Correct multi-sample drop in hZoomed mapping display 
+- When switching a processor to none, correct the toggle power tooltip
+- About screen copy button still shows on second, third, etc... 
+- Consistent menu scaling on processor menus for parameter edits
+- Fix a crash when editing a Macro name on an engine which had all zones removed
+
 
 ## Jan 31 (First beta day) changes
 
