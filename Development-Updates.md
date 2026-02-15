@@ -3,6 +3,54 @@ On Jan 30, 2026, we announced to the world the Shortcircuit XT beta. That beta a
 Since we are not doing individual versions of the beta, rather than a versioned change log, we will update this document with changes sort of every few weeks or so in a human consumable way.
 
 
+## February 8-14 2026: Beta week Two
+
+Many users gave us great feedback this week, and we keep finding and improving things. Special thanks to discord user davenose and GitHub user xard-dev for some super-excellent reports this week. This period is up to commit 012b71dc.
+
+### Larger New Features and Changes 
+- Expand support for Akai .AKP mappings and logic .EXS mappings, both of which now provide very basic import.
+- Add support for now MPE and Pitch Bend interact with non-12TET tunings, providing a few options for when to 
+  calculate retuning.
+- Make the 'OMNI' more (of 'OMNI', 'MPE', and 'Channel per Octave') a feature of the entire engine, not a given part.
+  To activate MPE, set the OMNI button to MPE and set a given part to receive on all channels in the part card.
+
+### Larger Bug Fixes
+- Several important Macro fixes
+   - Changing a Macro name with no selection no longer crashes
+   - Macro changes on silent parts would not reliably refresh in the UI
+- Simultaneous single-sample note-ons would not obey polyphony limits reliably. Fix.
+- Fix a problem where in some cases, in some DAW environments, large number of sample 
+  plugin state restore would not properly load a few zones, showing them as "Zone::14" rather
+  than the sample.
+- Fix a problem where a very rapid set of UI gestures could result in the wrong thread being
+  used for a small number of events. Linux displayed this with a full keyboard sweep of the mouse
+  resulting in a crash.
+
+### Smaller New Features and Changes
+- Paint gradients on all fade zones, not just the lead zone
+- Dropping multiple samples, pressing shift stacks them in velocity space
+- Include an Ubuntu 24 Linux Arm64 build in the nightlies
+- Browser preview amplitude applied continuously, not just at preview start
+- More consistent mouse cursor in zone layout area
+- Draggable text areas get quantization support and proper ranges, especially useful on pitch
+- Treemonster pitch ranges can receive tuning fraction type-ins (3/2 -> 7.02 semis etc)
+- All file drops and mapping pane edits put the UI in `[zone]` mode. Sorry bout that Benn!
+- Browser sorts by file extension then file name by default.
+- Complete the slower layout. 
+- Relocate the FM filter effect to AM mod.
+
+### Smaller Bug Fixes
+- Improve marquee selection scaling with large numbers of zones
+- Virtual keyboard note zero wouldn't note off when dragged to note 1 or 2
+- Fix a bug whereby the group matrix tooltip would not adjust when a targets base adjusted.
+- Fix a problem where processors could get the wrong value for a float parameter in their
+  initialization cycle, which basically led to occasional strange clicks in the VA processor
+  in some multi-zone-style cases.
+- Properly align the part and play cards.
+- Update the routing pane layout to bring the velocity slider to the zone screen also (but its still
+  not hooked up).
+
+
 ## February 1-7 2026: Beta Week One
 
 First week of beta (up until commit 6aef96) generated a wealth of feedback, leading to features, bug fixes, and more.
