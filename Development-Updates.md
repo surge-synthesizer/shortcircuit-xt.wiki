@@ -10,9 +10,10 @@ Many users gave us great feedback this week, and we keep finding and improving t
 ### Larger New Features and Changes 
 - Expand support for Akai .AKP mappings and logic .EXS mappings, both of which now provide very basic import.
 - Add support for now MPE and Pitch Bend interact with non-12TET tunings, providing a few options for when to 
-  calculate retuning.
-- Make the 'OMNI' more (of 'OMNI', 'MPE', and 'Channel per Octave') a feature of the entire engine, not a given part.
-  To activate MPE, set the OMNI button to MPE and set a given part to receive on all channels in the part card.
+  calculate retuning. [Be advised! This is still work in progress and may not work correctly yet. Will be fixed soon] 
+- Make the 'OMNI' mode (of 'OMNI', 'MPE', and 'Channel per Octave') a feature of the instance, not separate per part. Set the instance
+  to you omni-behavior of choice, and then all omni parts will use that.  
+  E.g. to activate MPE, set the OMNI button to MPE and set at least one part to receive on all channels in the part card.
 
 ### Larger Bug Fixes
 - Several important Macro fixes
@@ -27,7 +28,7 @@ Many users gave us great feedback this week, and we keep finding and improving t
   resulting in a crash.
 
 ### Smaller New Features and Changes
-- Paint gradients on all fade zones, not just the lead zone
+- Paint gradients on all zone fades, not just the lead zone
 - Dropping multiple samples, pressing shift stacks them in velocity space
 - Include an Ubuntu 24 Linux Arm64 build in the nightlies
 - Browser preview amplitude applied continuously, not just at preview start
@@ -36,8 +37,7 @@ Many users gave us great feedback this week, and we keep finding and improving t
 - Treemonster pitch ranges can receive tuning fraction type-ins (3/2 -> 7.02 semis etc)
 - All file drops and mapping pane edits put the UI in `[zone]` mode. Sorry bout that Benn!
 - Browser sorts by file extension then file name by default.
-- Complete the slower layout. 
-- Relocate the FM filter effect to AM mod.
+- Complete the "slewer" processor layout. 
 
 ### Smaller Bug Fixes
 - Improve marquee selection scaling with large numbers of zones
