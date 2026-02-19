@@ -10,7 +10,7 @@ Many users gave us great feedback this week, and we keep finding and improving t
 ### Larger New Features and Changes 
 - Expand support for Akai .AKP mappings and logic .EXS mappings, both of which now provide very basic import.
 - Add support for now MPE and Pitch Bend interact with non-12TET tunings, providing a few options for when to 
-  calculate retuning. [Be advised! This is still work in progress and may not work correctly yet. Will be fixed soon] 
+  calculate retuning.
 - Make the 'OMNI' mode (of 'OMNI', 'MPE', and 'Channel per Octave') a feature of the instance, not separate per part. Set the instance
   to you omni-behavior of choice, and then all omni parts will use that.  
   E.g. to activate MPE, set the OMNI button to MPE and set at least one part to receive on all channels in the part card.
