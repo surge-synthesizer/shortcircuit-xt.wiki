@@ -3,6 +3,37 @@ On Jan 30, 2026, we announced to the world the Shortcircuit XT beta. That beta a
 Since we are not doing individual versions of the beta, rather than a versioned change log, we will update this document with changes sort of every few weeks or so in a human consumable way.
 
 
+## February 15-22 2026: Beta week Three
+
+## Larger features and changes
+
+- Voice and Group matrix get key track and keytrack-with-bend modulation sources
+- MPE/PitchBend interaction with Tuning systems has a variety of options about how to apply tuning 
+- For Mono and Legato, implement both constant rate and constant time portamento/glide.
+- An initial implementation (off for non-developers) of Undo/Redo in the code base, which means
+  we should be able to get undo/redo into 1.0.
+- Sample playback pitch is now a modulation target
+
+# Larger bug fixes
+
+- Fix an interaction with StudioOne which would not allow extra output busses to be activated
+
+## Smaller changes
+- Variant file open opens file picker in sample directory
+- A collection of small infrastructure and code quality merges
+- LFO default tis sine, not step; LFO menu improved.
+- Improve the error screen in presence of multiple errors
+- Adjust filter layouts to use full width of processor section
+
+
+## Smaller bug fixes
+- No longer crash if an SFZ file contains invalid utf8 text
+- Correct a bug with the moved oversample button
+- Fix a DSP error which could make the Shepard phaser pop on attack
+- Fix overlapping hotzones in mapping area, making one key zones resizable
+- Type-ins on envelopes etc... are millisecond by default
+
+
 ## February 8-14 2026: Beta week Two
 
 Many users gave us great feedback this week, and we keep finding and improving things. Special thanks to discord user davenose and GitHub user xard-dev for some super-excellent reports this week. This period is up to commit 012b71dc.
