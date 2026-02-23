@@ -5,6 +5,8 @@ Since we are not doing individual versions of the beta, rather than a versioned 
 
 ## February 15-22 2026: Beta week Three
 
+As of 14cc4ed
+
 ## Larger features and changes
 
 - Voice and Group matrix get key track and keytrack-with-bend modulation sources
