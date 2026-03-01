@@ -2,6 +2,39 @@ On Jan 30, 2026, we announced to the world the Shortcircuit XT beta. That beta a
 
 Since we are not doing individual versions of the beta, rather than a versioned change log, we will update this document with changes sort of every few weeks or so in a human consumable way.
 
+## Feb 22 - Mar 1 2026: Beta week Four.
+
+Probably move to bi-weekly change logs for a bit. This is up to fc05412
+
+### Larger Features and Changes
+
+- Substantially upgrade the EQ 3 band proc UI to allow draggable bands and bandwidths
+- SinePlus processor shows the waveform being generated.
+- Export features: An incredibly rudimentary SFZ export; an option to collect all samples in a patch into a directory.
+- Refactor the SFZ loader, as part of a plan to refactor *all* the multi-format loaders a bit, making cleaner code but also supporting
+  several new opcodes and correctly setting up decay and release stage of ampeg.
+- Edit velocity sensitivity (a group feature) from *either* the group or zone routing screen.
+
+### Larger Bug Fixes
+
+- Fix a problem where 16-variant zones would show the wrong sample in the tabbed display.
+- Dont use sample metadata key and velocity range when drag-and-drop importing a sample, just when double-click importing
+
+### Smaller Features and Changes
+
+- SFZ import warns and auto fixes when lokey < hikey etc...
+- Improved many more proc layouts 
+- Have the matrix sources for the Random sources include the distribution.
+- Expand voice and group matrix to 18 rows
+- Remove a warning about GIG dimensions, although still don't properly support robust GIG import.
+
+### Smaller Bug and Code Fixes
+
+- Apply a patch to the waveshapers where some wave shapes interacted poorly with DC Blockers
+- Upgrade fmt and taocpp/json libraries for newest windows compilers
+- Upgrade innosetup and GitHub actions behaviors
+- Correct tooltip for modulation envelope target depths, using milliseconds
+- Rework the error reporting path.
 
 ## February 15-22 2026: Beta week Three
 
